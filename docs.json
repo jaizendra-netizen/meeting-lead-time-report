@@ -1,0 +1,10 @@
+{
+  "name": "meeting-lead-time-report",
+  "description": "Go CLI and library: days between booking a meeting and holding it, median, p90 and the share held within a number of days you set, from a CSV.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
